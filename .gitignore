@@ -1,0 +1,18 @@
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*.pkl
+
+# Flutter
+build/
+.dart_tool/
+.packages
+.pub-cache/
+ios/Flutter/.last_build_id
+android/app/src/main/res/values/strings.xml
+
+# IDEs
+.vscode/
+.idea/
+*.swp
